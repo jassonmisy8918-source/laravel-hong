@@ -1,0 +1,67 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 3762267 */
+  src: url('iconfont.woff2?t=1689306133057') format('woff2'),
+       url('iconfont.woff?t=1689306133057') format('woff'),
+       url('iconfont.ttf?t=1689306133057') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-search:before {
+  content: "\e630";
+}
+
+.icon-a-lujing1:before {
+  content: "\e62f";
+}
+
+.icon-fenxiang:before {
+  content: "\e62e";
+}
+
+.icon-football:before {
+  content: "\e62c";
+}
+
+.icon-basketball:before {
+  content: "\e62d";
+}
+
+.icon-read:before {
+  content: "\e62b";
+}
+
+.icon-back:before {
+  content: "\e628";
+}
+
+.icon-share-1:before {
+  content: "\e61d";
+}
+
+.icon-video:before {
+  content: "\e61e";
+}
+
+.icon-arrow-right:before {
+  content: "\e665";
+}
+
+.icon-tips_fill:before {
+  content: "\e675";
+}
+
+.icon-arrow-bottom:before {
+  content: "\e606";
+}
+
+.icon-copy:before {
+  content: "\63";
+}
+
